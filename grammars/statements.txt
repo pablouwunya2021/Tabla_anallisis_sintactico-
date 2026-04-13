@@ -1,0 +1,22 @@
+
+# Programa: secuencia de sentencias
+P   -> SL
+SL  -> S SL | ε
+
+# Sentencias
+S   -> id := E ; | print ( EL ) ; | return E ;
+
+# Lista de expresiones (argumentos de print)
+EL  -> E EL'
+EL' -> , E EL' | ε
+
+# Expresiones aritméticas con suma y resta
+E   -> T E'
+E'  -> + T E' | - T E' | ε
+
+# Términos con multiplicación y división
+T   -> F T'
+T'  -> * F T' | / F T' | ε
+
+# Factores atómicos
+F   -> id | num | ( E )
