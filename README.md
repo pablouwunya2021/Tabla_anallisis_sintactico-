@@ -28,18 +28,6 @@ first-follow-parser/
 
 ---
 
-## Requisitos
-
-- Python 3.10 o superior
-- pytest (solo para ejecutar las pruebas)
-
-```bash
-pip install pytest
-```
-
-No se requieren dependencias externas adicionales.
-
----
 
 ## Uso
 
@@ -222,6 +210,6 @@ celda acumula más de una producción.
 
 | Gramática               | No-terminales | Terminales | ¿Es LL(1)? |
 |-------------------------|:-------------:|:----------:|:----------:|
-| Expresiones aritméticas |       5       |     5      |   ✅ Sí    |
-| Expresiones booleanas   |       5       |     6      |   ✅ Sí    |
-| Lenguaje de sentencias  |      10       |     10     |   ✅ Sí    |
+| Expresiones aritméticas |       5       |     5      |    Sí    |
+| Expresiones booleanas   |       5       |     6      |    Sí    |
+| Lenguaje de sentencias  |      10       |     10     |    Sí    |

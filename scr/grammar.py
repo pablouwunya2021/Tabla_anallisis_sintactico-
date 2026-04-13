@@ -15,15 +15,6 @@ class Grammar:
     """
     Gramática libre de contexto inmutable.
 
-    Atributos:
-        productions:    Mapeo de cada no-terminal a su lista de lados
-                        derechos, donde cada RHS es una secuencia ordenada
-                        de símbolos gramaticales.
-        start:          Símbolo inicial de la gramática.
-        non_terminals:  Conjunto derivado de todos los símbolos del lado
-                        izquierdo (no-terminales).
-        terminals:      Conjunto derivado de todo símbolo que no sea
-                        no-terminal ni EPSILON.
     """
 
     productions: dict[str, list[list[str]]]
@@ -65,9 +56,7 @@ class Grammar:
         """
         Genera cada par (lhs, rhs) en el orden de definición de la gramática.
 
-        Aplana el diccionario de producciones para que los algoritmos
-        de FIRST, FOLLOW y tabla sintáctica no necesiten conocer la
-        estructura interna del almacenamiento.
+    
         """
         for lhs, rhs_list in self.productions.items():
             for rhs in rhs_list:
